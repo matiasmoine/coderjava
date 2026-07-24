@@ -1,4 +1,5 @@
-package demo.src.main.java.com.example.demo.model;
+// package demo.src.main.java.com.example.demo.model;
+package com.example.demo.model;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
